@@ -13,7 +13,7 @@ public class POST_CreateWorkspace {
 
 		given()
 
-				.header("X-API-Key", "PMAK-691b465061a472000157e6f1-97be09f2d156965207721917c5f3cb0a0c")
+//				.header("X-API-Key", "PMAK-691b465061a472000157e6f1-97be09f2d156965207721917c5f3cb0a0c")
 				.header("Content-Type", "application/json")
 				.body("{\r\n"
 						+ "    \"workspace\": {\r\n"
