@@ -16,7 +16,7 @@ public class ValidateData {
 
 		given()
 
-//				.header("X-API-Key", "")
+//				.header("ey", "")
 
 				.log().all()
 

@@ -18,7 +18,7 @@ public class DELETERepository {
 		
 		.header("Accept", "application/vnd.github+json")
 
-                .header("Authorization", "")//
+                .header("Aut", "")//
 		
 		.header("X-GitHub-Api-Version", "2022-11-28")
 		
